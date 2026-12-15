@@ -1,7 +1,6 @@
 # golem-spectral-id
 
-Identificación espectral de las descargas del tokamak GOLEM (FJFI ČVUT, Praga) con sus cinco espectrómetros
-(UV, VIS, IRVISUV, Halpha, IR).
+Identificación espectral de las descargas del tokamak GOLEM (UV, VIS, IRVISUV, Halpha, IR).
 
 ## Instalar
 
