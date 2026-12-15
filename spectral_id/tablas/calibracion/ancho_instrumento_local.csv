@@ -1,0 +1,247 @@
+espectrometro,px,fwhm_px,fuente,extrapolado
+IR,0.0,3.2596,lámpara × 1.00,True
+IR,25.0,3.2596,lámpara × 1.00,True
+IR,50.0,3.2596,lámpara × 1.00,True
+IR,75.0,3.2596,lámpara × 1.00,True
+IR,100.0,3.1844,lámpara × 1.00,False
+IR,125.0,3.0833,lámpara × 1.00,False
+IR,150.0,2.9821,lámpara × 1.00,False
+IR,175.0,2.881,lámpara × 1.00,False
+IR,200.0,2.7798,lámpara × 1.00,False
+IR,225.0,2.6787,lámpara × 1.00,False
+IR,250.0,2.5775,lámpara × 1.00,False
+IR,275.0,2.4764,lámpara × 1.00,False
+IR,300.0,2.3752,lámpara × 1.00,False
+IR,325.0,2.2741,lámpara × 1.00,False
+IR,350.0,2.1729,lámpara × 1.00,False
+IR,375.0,2.0718,lámpara × 1.00,False
+IR,400.0,1.9706,lámpara × 1.00,False
+IR,425.0,1.8695,lámpara × 1.00,False
+IR,450.0,1.8363,lámpara × 1.00,False
+IR,475.0,1.8122,lámpara × 1.00,False
+IR,500.0,1.788,lámpara × 1.00,False
+IR,525.0,1.7638,lámpara × 1.00,False
+IR,550.0,1.7396,lámpara × 1.00,False
+IR,575.0,1.7154,lámpara × 1.00,False
+IR,600.0,1.6913,lámpara × 1.00,False
+IR,625.0,1.6671,lámpara × 1.00,False
+IR,650.0,1.6429,lámpara × 1.00,False
+IR,675.0,1.6187,lámpara × 1.00,False
+IR,700.0,1.5946,lámpara × 1.00,False
+IR,725.0,1.5666,lámpara × 1.00,False
+IR,750.0,1.5361,lámpara × 1.00,False
+IR,775.0,1.5057,lámpara × 1.00,False
+IR,800.0,1.4752,lámpara × 1.00,False
+IR,825.0,1.4448,lámpara × 1.00,False
+IR,850.0,1.4143,lámpara × 1.00,False
+IR,875.0,1.3839,lámpara × 1.00,False
+IR,900.0,1.3817,lámpara × 1.00,False
+IR,925.0,1.382,lámpara × 1.00,False
+IR,950.0,1.3822,lámpara × 1.00,False
+IR,975.0,1.3824,lámpara × 1.00,False
+IR,1000.0,1.3827,lámpara × 1.00,False
+IR,1025.0,1.3829,lámpara × 1.00,False
+IR,1050.0,1.3831,lámpara × 1.00,False
+IR,1075.0,1.3834,lámpara × 1.00,False
+IR,1100.0,1.3836,lámpara × 1.00,False
+IR,1125.0,1.3838,lámpara × 1.00,False
+IR,1150.0,1.3841,lámpara × 1.00,False
+IR,1175.0,1.3843,lámpara × 1.00,False
+IR,1200.0,1.3906,lámpara × 1.00,False
+IR,1225.0,1.4134,lámpara × 1.00,False
+IR,1250.0,1.4362,lámpara × 1.00,False
+IR,1275.0,1.459,lámpara × 1.00,False
+IR,1300.0,1.4818,lámpara × 1.00,False
+IR,1325.0,1.5046,lámpara × 1.00,False
+IR,1350.0,1.5274,lámpara × 1.00,False
+IR,1375.0,1.5502,lámpara × 1.00,False
+IR,1400.0,1.573,lámpara × 1.00,False
+IR,1425.0,1.5958,lámpara × 1.00,False
+IR,1450.0,1.6186,lámpara × 1.00,False
+IR,1475.0,1.6233,lámpara × 1.00,True
+IR,1500.0,1.6233,lámpara × 1.00,True
+IR,1525.0,1.6233,lámpara × 1.00,True
+IR,1550.0,1.6233,lámpara × 1.00,True
+IR,1575.0,1.6233,lámpara × 1.00,True
+IR,1600.0,1.6233,lámpara × 1.00,True
+IR,1625.0,1.6233,lámpara × 1.00,True
+IR,1650.0,1.6233,lámpara × 1.00,True
+IR,1675.0,1.6233,lámpara × 1.00,True
+IR,1700.0,1.6233,lámpara × 1.00,True
+IR,1725.0,1.6233,lámpara × 1.00,True
+IR,1750.0,1.6233,lámpara × 1.00,True
+IR,1775.0,1.6233,lámpara × 1.00,True
+IR,1800.0,1.6233,lámpara × 1.00,True
+IR,1825.0,1.6233,lámpara × 1.00,True
+IR,1850.0,1.6233,lámpara × 1.00,True
+IR,1875.0,1.6233,lámpara × 1.00,True
+IR,1900.0,1.6233,lámpara × 1.00,True
+IR,1925.0,1.6233,lámpara × 1.00,True
+IR,1950.0,1.6233,lámpara × 1.00,True
+IR,1975.0,1.6233,lámpara × 1.00,True
+IR,2000.0,1.6233,lámpara × 1.00,True
+IR,2025.0,1.6233,lámpara × 1.00,True
+IRVISUV,0.0,2.1317,"lámpara × 1.14 × 0.83 (plasma, A29)",True
+IRVISUV,25.0,2.1317,"lámpara × 1.14 × 0.83 (plasma, A29)",True
+IRVISUV,50.0,2.1317,"lámpara × 1.14 × 0.83 (plasma, A29)",True
+IRVISUV,75.0,2.1317,"lámpara × 1.14 × 0.83 (plasma, A29)",True
+IRVISUV,100.0,2.1317,"lámpara × 1.14 × 0.83 (plasma, A29)",True
+IRVISUV,125.0,2.1317,"lámpara × 1.14 × 0.83 (plasma, A29)",True
+IRVISUV,150.0,2.1317,"lámpara × 1.14 × 0.83 (plasma, A29)",True
+IRVISUV,175.0,2.1317,"lámpara × 1.14 × 0.83 (plasma, A29)",True
+IRVISUV,200.0,2.1317,"lámpara × 1.14 × 0.83 (plasma, A29)",True
+IRVISUV,225.0,2.1317,"lámpara × 1.14 × 0.83 (plasma, A29)",True
+IRVISUV,250.0,2.1317,"lámpara × 1.14 × 0.83 (plasma, A29)",True
+IRVISUV,275.0,2.1317,"lámpara × 1.14 × 0.83 (plasma, A29)",True
+IRVISUV,300.0,2.1317,"lámpara × 1.14 × 0.83 (plasma, A29)",True
+IRVISUV,325.0,2.1317,"lámpara × 1.14 × 0.83 (plasma, A29)",True
+IRVISUV,350.0,2.1317,"lámpara × 1.14 × 0.83 (plasma, A29)",True
+IRVISUV,375.0,2.1317,"lámpara × 1.14 × 0.83 (plasma, A29)",True
+IRVISUV,400.0,2.1317,"lámpara × 1.14 × 0.83 (plasma, A29)",True
+IRVISUV,425.0,2.1317,"lámpara × 1.14 × 0.83 (plasma, A29)",True
+IRVISUV,450.0,2.1317,"lámpara × 1.14 × 0.83 (plasma, A29)",True
+IRVISUV,475.0,2.35,"lámpara × 1.14 × 0.92 (plasma, A29)",True
+IRVISUV,500.0,2.5683,lámpara × 1.14,True
+IRVISUV,525.0,2.5683,lámpara × 1.14,True
+IRVISUV,550.0,2.5667,lámpara × 1.14,False
+IRVISUV,575.0,2.5648,lámpara × 1.14,False
+IRVISUV,600.0,2.5629,lámpara × 1.14,False
+IRVISUV,625.0,2.5611,lámpara × 1.14,False
+IRVISUV,650.0,2.6097,plasma,False
+IRVISUV,675.0,2.585,plasma,False
+IRVISUV,700.0,2.5603,plasma,False
+IRVISUV,725.0,2.5356,plasma,False
+IRVISUV,750.0,2.511,plasma,False
+IRVISUV,775.0,2.4863,plasma,False
+IRVISUV,800.0,2.4616,plasma,False
+IRVISUV,825.0,2.4279,plasma,False
+IRVISUV,850.0,2.3784,plasma,False
+IRVISUV,875.0,2.3289,plasma,False
+IRVISUV,900.0,2.2793,plasma,False
+IRVISUV,925.0,2.2298,plasma,False
+IRVISUV,950.0,2.1802,plasma,False
+IRVISUV,975.0,2.1307,plasma,False
+IRVISUV,1000.0,2.0812,plasma,False
+IRVISUV,1025.0,2.1359,lámpara × 1.14,False
+IRVISUV,1050.0,2.0975,lámpara × 1.14,False
+IRVISUV,1075.0,2.0591,lámpara × 1.14,False
+IRVISUV,1100.0,2.0207,lámpara × 1.14,False
+IRVISUV,1125.0,1.9823,lámpara × 1.14,False
+IRVISUV,1150.0,1.9439,lámpara × 1.14,False
+IRVISUV,1175.0,1.9273,lámpara × 1.14,False
+IRVISUV,1200.0,1.9815,lámpara × 1.14,False
+IRVISUV,1225.0,2.0358,lámpara × 1.14,False
+IRVISUV,1250.0,2.09,lámpara × 1.14,False
+IRVISUV,1275.0,2.1442,lámpara × 1.14,False
+IRVISUV,1300.0,2.1984,lámpara × 1.14,False
+IRVISUV,1325.0,2.2526,lámpara × 1.14,False
+IRVISUV,1350.0,2.3068,lámpara × 1.14,False
+IRVISUV,1375.0,2.3864,lámpara × 1.14,False
+IRVISUV,1400.0,2.6685,lámpara × 1.14,False
+IRVISUV,1425.0,2.9505,lámpara × 1.14,False
+IRVISUV,1450.0,3.2325,lámpara × 1.14,False
+IRVISUV,1475.0,3.5146,lámpara × 1.14,False
+IRVISUV,1500.0,3.7966,lámpara × 1.14,False
+IRVISUV,1525.0,4.0787,lámpara × 1.14,False
+IRVISUV,1550.0,4.3607,lámpara × 1.14,False
+IRVISUV,1575.0,4.46,lámpara × 1.14,True
+IRVISUV,1600.0,4.46,lámpara × 1.14,True
+IRVISUV,1625.0,4.46,lámpara × 1.14,True
+IRVISUV,1650.0,4.46,lámpara × 1.14,True
+IRVISUV,1675.0,4.46,lámpara × 1.14,True
+IRVISUV,1700.0,4.46,lámpara × 1.14,True
+IRVISUV,1725.0,4.46,lámpara × 1.14,True
+IRVISUV,1750.0,4.46,lámpara × 1.14,True
+IRVISUV,1775.0,4.46,lámpara × 1.14,True
+IRVISUV,1800.0,4.46,lámpara × 1.14,True
+IRVISUV,1825.0,4.46,lámpara × 1.14,True
+IRVISUV,1850.0,4.46,lámpara × 1.14,True
+IRVISUV,1875.0,4.46,lámpara × 1.14,True
+IRVISUV,1900.0,4.46,lámpara × 1.14,True
+IRVISUV,1925.0,4.46,lámpara × 1.14,True
+IRVISUV,1950.0,4.46,lámpara × 1.14,True
+IRVISUV,1975.0,4.46,lámpara × 1.14,True
+IRVISUV,2000.0,4.46,lámpara × 1.14,True
+IRVISUV,2025.0,4.46,lámpara × 1.14,True
+VIS,0.0,2.4171,lámpara × 0.96,True
+VIS,25.0,2.4171,lámpara × 0.96,True
+VIS,50.0,2.4171,lámpara × 0.96,True
+VIS,75.0,2.4171,lámpara × 0.96,True
+VIS,100.0,2.4171,lámpara × 0.96,True
+VIS,125.0,2.4171,lámpara × 0.96,True
+VIS,150.0,2.4171,lámpara × 0.96,True
+VIS,175.0,2.4171,lámpara × 0.96,True
+VIS,200.0,2.4171,lámpara × 0.96,True
+VIS,225.0,2.4171,lámpara × 0.96,True
+VIS,250.0,2.4171,lámpara × 0.96,True
+VIS,275.0,2.4171,lámpara × 0.96,True
+VIS,300.0,2.4171,lámpara × 0.96,True
+VIS,325.0,2.4171,lámpara × 0.96,True
+VIS,350.0,2.4171,lámpara × 0.96,True
+VIS,375.0,2.4171,lámpara × 0.96,True
+VIS,400.0,2.4171,lámpara × 0.96,True
+VIS,425.0,2.4171,lámpara × 0.96,True
+VIS,450.0,2.4171,lámpara × 0.96,True
+VIS,475.0,2.4171,lámpara × 0.96,True
+VIS,500.0,2.4171,lámpara × 0.96,True
+VIS,525.0,2.4171,lámpara × 0.96,True
+VIS,550.0,2.4171,lámpara × 0.96,True
+VIS,575.0,2.4171,lámpara × 0.96,True
+VIS,600.0,2.4171,lámpara × 0.96,True
+VIS,625.0,2.4171,lámpara × 0.96,True
+VIS,650.0,2.4171,lámpara × 0.96,True
+VIS,675.0,2.4171,lámpara × 0.96,True
+VIS,700.0,2.4171,lámpara × 0.96,True
+VIS,725.0,2.4171,lámpara × 0.96,True
+VIS,750.0,2.4171,lámpara × 0.96,True
+VIS,775.0,2.4171,lámpara × 0.96,True
+VIS,800.0,2.4171,lámpara × 0.96,True
+VIS,825.0,2.4171,lámpara × 0.96,True
+VIS,850.0,2.4171,lámpara × 0.96,True
+VIS,875.0,2.4171,lámpara × 0.96,True
+VIS,900.0,2.4171,lámpara × 0.96,True
+VIS,925.0,2.4171,lámpara × 0.96,True
+VIS,950.0,2.4171,lámpara × 0.96,True
+VIS,975.0,2.4171,lámpara × 0.96,True
+VIS,1000.0,2.4171,lámpara × 0.96,True
+VIS,1025.0,2.4171,lámpara × 0.96,True
+VIS,1050.0,2.4171,lámpara × 0.96,True
+VIS,1075.0,2.4171,lámpara × 0.96,True
+VIS,1100.0,2.4171,lámpara × 0.96,True
+VIS,1125.0,2.4171,lámpara × 0.96,True
+VIS,1150.0,2.4119,lámpara × 0.96,False
+VIS,1175.0,2.3738,lámpara × 0.96,False
+VIS,1200.0,2.3357,lámpara × 0.96,False
+VIS,1225.0,2.2976,lámpara × 0.96,False
+VIS,1250.0,2.2595,lámpara × 0.96,False
+VIS,1275.0,2.2214,lámpara × 0.96,False
+VIS,1300.0,2.1833,lámpara × 0.96,False
+VIS,1325.0,2.1452,lámpara × 0.96,False
+VIS,1350.0,2.1071,lámpara × 0.96,False
+VIS,1375.0,2.069,lámpara × 0.96,False
+VIS,1400.0,2.0309,lámpara × 0.96,False
+VIS,1425.0,1.986,lámpara × 0.96,False
+VIS,1450.0,1.9349,lámpara × 0.96,False
+VIS,1475.0,1.8839,lámpara × 0.96,False
+VIS,1500.0,1.8329,lámpara × 0.96,False
+VIS,1525.0,1.7818,lámpara × 0.96,False
+VIS,1550.0,1.7308,lámpara × 0.96,False
+VIS,1575.0,1.6797,lámpara × 0.96,False
+VIS,1600.0,1.6287,lámpara × 0.96,False
+VIS,1625.0,1.6113,lámpara × 0.96,False
+VIS,1650.0,1.607,lámpara × 0.96,False
+VIS,1675.0,1.6027,lámpara × 0.96,False
+VIS,1700.0,1.5984,lámpara × 0.96,False
+VIS,1725.0,1.5941,lámpara × 0.96,False
+VIS,1750.0,1.5898,lámpara × 0.96,False
+VIS,1775.0,1.5855,lámpara × 0.96,False
+VIS,1800.0,1.5812,lámpara × 0.96,False
+VIS,1825.0,1.5769,lámpara × 0.96,False
+VIS,1850.0,1.5726,lámpara × 0.96,False
+VIS,1875.0,1.5683,lámpara × 0.96,False
+VIS,1900.0,1.564,lámpara × 0.96,False
+VIS,1925.0,1.7148,lámpara × 0.96,False
+VIS,1950.0,2.1871,lámpara × 0.96,False
+VIS,1975.0,2.6593,lámpara × 0.96,False
+VIS,2000.0,3.1316,lámpara × 0.96,False
+VIS,2025.0,3.5245,lámpara × 0.96,True

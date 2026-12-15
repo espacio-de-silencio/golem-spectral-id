@@ -1,0 +1,14 @@
+ion,desde_nm,hasta_nm,excluir_en,nota
+H I,656.2,656.36,,H-alfa
+H I,486.05,486.21,,H-beta
+H I,433.97,434.12,IRVISUV,"H-gamma: en IRVISUV se mezcla con otra línea y lee +0.7 a +0.9 nm (respaldo, paso 3)"
+He I,667.8,667.83,,
+He I,706.5,706.6,,
+He I,728.1,728.16,,
+He I,447.13,447.18,IRVISUV,"en IRVISUV la componente prohibida He I 447.04 la corre ~0.06 nm hacia el azul (respaldo, paso 12): no sirve de ancla ahí"
+He I,388.84,388.88,,
+He I,471.3,471.34,,
+O I,777.15,777.56,,impureza; solo si se piden anclas de O I
+O I,844.6,844.7,,impureza; solo si se piden anclas de O I
+He I,587.55,587.6,IRVISUV,16-nov: solo para VIS (en IRVISUV satura casi siempre); si satura en VIS el filtro de saturación la quita
+H I,410.1,410.25,IRVISUV,"H-delta, 16-nov: para UV (en IRVISUV no hay forma del eje medida en 410 nm)"

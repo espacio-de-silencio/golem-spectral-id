@@ -1,0 +1,19 @@
+ion,desde_nm,hasta_nm,excluir_en,cuidado
+He I,388.84,388.88,,
+He I,396.46,396.49,,
+He I,402.61,402.64,,
+He I,412.07,412.10,,
+He I,438.78,438.81,,
+He I,447.13,447.18,IRVISUV,"compañera prohibida He I 447.04 (su peso depende de la densidad) la corre ~0.06 nm al azul en el IRVISUV (respaldo, paso 12)"
+He I,471.30,471.34,,
+He I,492.18,492.20,,"tiene compañera prohibida He I 492.06 (depende de la densidad); si sale corrida al azul, sospechar de ella antes que del eje"
+He I,501.55,501.58,IRVISUV,"5-dic (A77): en IRVISUV se mezcla con el multiplete N II 500.5 (501.06–501.64, N II 501.639 a 0.07 nm): su centro se mueve 0.11 nm entre frames (otras He I: 0.04)"
+He I,504.76,504.79,,
+He I,587.55,587.60,,"en el IRVISUV casi siempre satura (entonces no se mide)"
+He I,667.80,667.83,,
+He I,706.50,706.60,,
+He I,728.10,728.16,,
+H I,410.10,410.25,,
+H I,434.00,434.12,IRVISUV,"H-gamma: en el IRVISUV se mezcla con otra línea y lee +0.7 a +0.9 nm (respaldo, paso 3)"
+H I,486.05,486.21,,
+H I,656.20,656.36,,
