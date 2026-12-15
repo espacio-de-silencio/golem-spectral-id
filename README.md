@@ -7,7 +7,7 @@ Identificación espectral de las descargas del tokamak GOLEM (UV, VIS, IRVISUV, 
 Python 3.10 o más nuevo, con Tkinter.
 
 ```
-pip install git+https://github.com/<usuario>/golem-spectral-id
+pip install git+https://github.com/espacio-de-silencio/golem-spectral-id
 ```
 
 o, con el repositorio descargado:
@@ -32,8 +32,10 @@ Desde Python:
 ```python
 from spectral_id import analisis_shot
 
-res = analisis_shot.correr(46484, carpeta=".", gas="H")
-print(res.asignaciones[["rotulo", "nivel"]])
+if __name__ == "__main__":
+    res = analisis_shot.correr(46484, carpeta=".", gas="H")
+    print(res.asignaciones[["rotulo", "nivel"]])
 ```
+
 
 
